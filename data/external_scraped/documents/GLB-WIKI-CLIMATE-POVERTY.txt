@@ -1,0 +1,7 @@
+TITLE: Climate change and poverty
+SOURCE: Wikipedia English (Public Knowledge) (https://en.wikipedia.org/wiki/Climate_change_and_poverty)
+SCOPE: Global | DOMAIN: climate | LANGUAGE: en
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:21.988076+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Climate change and poverty are deeply intertwined because climate change disproportionally affects poor people in low-income communities and developing countries around the world. The impoverished have a higher chance of experiencing the ill-effects of climate change due to the increased exposure and vulnerability. Vulnerability represents the degree to which a system is susceptible to, or unable to cope with, adverse effects of climate change including climate variability and extremes.

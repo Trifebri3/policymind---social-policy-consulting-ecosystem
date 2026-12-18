@@ -1,0 +1,4 @@
+program_id,nama_program,isu_utama,wilayah,anggaran_idr,sasaran,status_validasi
+PRG-CSV-01,Penguatan Ekonomi Perempuan Pedesaan,Kemiskinan & Kerentanan Ekonomi,Kabupaten Bandung,275000000,Perempuan Kepala Keluarga,synthetic_dummy
+PRG-CSV-02,Lumbung Pangan & Irigasi Tetes Desa,Gagal Panen & Kekeringan,Kabupaten Garut,510000000,Petani Padi & Hortikultura,synthetic_dummy
+PRG-CSV-03,Komite Siaga Banjir Tingkat RW,Banjir Berulang,Kecamatan Dayeuhkolot,180000000,Warga Bantaran Sungai,synthetic_dummy

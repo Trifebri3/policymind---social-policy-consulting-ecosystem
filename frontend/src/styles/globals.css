@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@keyframes pm-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pm-glow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes pm-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pm-animate-float {
+  animation: pm-float 5s ease-in-out infinite;
+}
+
+.pm-animate-glow {
+  animation: pm-glow 4.5s ease-in-out infinite;
+}
+
+.pm-animate-fade-up {
+  animation: pm-fade-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--pm-bg);
+    color: var(--pm-text);
+    font-family: var(--pm-font-sans);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--pm-primary-light);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-animate-float,
+  .pm-animate-glow,
+  .pm-animate-fade-up {
+    animation: none !important;
+  }
+}

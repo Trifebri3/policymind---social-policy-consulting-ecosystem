@@ -1,0 +1,52 @@
+:root {
+  /* Brand & Surface Tokens — White & Seamless Teal */
+  --pm-primary: #0f766e;
+  --pm-primary-hover: #0d625b;
+  --pm-primary-light: #14b8a6;
+  --pm-primary-foreground: #ffffff;
+
+  --pm-secondary: #ecfaf8;
+  --pm-secondary-foreground: #0f766e;
+
+  --pm-accent: #14b8a6;
+  --pm-accent-foreground: #0b3b3c;
+
+  --pm-bg: #fafefe;
+  --pm-surface: #ffffff;
+  --pm-surface-muted: #f2fbf9;
+
+  --pm-text: #0f2928;
+  --pm-text-muted: #5b7876;
+  --pm-border: #e2efed;
+
+  /* Semantic Status Tokens */
+  --pm-success: #0f766e;
+  --pm-success-bg: #e6f7f5;
+  --pm-warning: #9a6b16;
+  --pm-warning-bg: #fbf4e4;
+  --pm-danger: #b42318;
+  --pm-danger-bg: #fef3f2;
+  --pm-info: #0e7490;
+  --pm-info-bg: #ecfeff;
+
+  /* Typography, Radius & Shadows */
+  --pm-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pm-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --pm-radius-sm: 0.5rem;
+  --pm-radius-md: 0.625rem;
+  --pm-radius-lg: 0.875rem;
+
+  --pm-shadow-sm: 0 1px 3px rgba(15, 118, 110, 0.05), 0 1px 2px rgba(15, 118, 110, 0.03);
+  --pm-shadow-md: 0 10px 30px -6px rgba(15, 118, 110, 0.12), 0 4px 12px -2px rgba(15, 118, 110, 0.05);
+}
+
+/* Future dark mode token preparation */
+[data-theme="dark"] {
+  --pm-bg: #0b1918;
+  --pm-surface: #112422;
+  --pm-surface-muted: #17302d;
+  --pm-text: #eef7f6;
+  --pm-text-muted: #8fb3af;
+  --pm-border: #21403c;
+}

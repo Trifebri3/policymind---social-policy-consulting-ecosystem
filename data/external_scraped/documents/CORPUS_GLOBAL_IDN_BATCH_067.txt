@@ -1,0 +1,202 @@
+POLICYMIND EXTERNAL KNOWLEDGE CORPUS BATCH 067
+RECORD_RANGE: 3301-3350 | GOVERNANCE: external_scraped / unvalidated
+========================================================================
+[ID-ANTARA-017] (Indonesia | governance | id) Komite PKN optimistis capai target rasio kewirausahaan nasional 2029
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927177/komite-pkn-optimistis-capai-target-rasio-kewirausahaan-nasional-2029 | Date: Fri, 18 Dec 2026 14:27:18 +0700
+Komite PKN optimistis capai target rasio kewirausahaan nasional 2029. Menteri UMKM Maman Abdurrahman optimistis Komite Pengembangan Kewirausahaan Nasional (PKN) akan mampu melampaui target ...
+
+[ID-ANTARA-018] (Indonesia | governance | id) Persib tak akan remehkan PathumUnited
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927174/persib-tak-akan-remehkan-pathumunited | Date: Fri, 18 Dec 2026 14:26:12 +0700
+Persib tak akan remehkan PathumUnited. Perwakilan PT PERSIB Bandung Bermartabat, Adhitia Putra Herawan, tak memandang remeh BG Pathum United setelah undian ...
+
+[ID-ANTARA-019] (Indonesia | governance | id) Bandara Batam mudahkan pelayanan dengan customer service digital
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927171/bandara-batam-mudahkan-pelayanan-dengan-customer-service-digital | Date: Fri, 18 Dec 2026 14:25:56 +0700
+Bandara Batam mudahkan pelayanan dengan customer service digital. Bandara Internasional Hang Nadim Batam, Kepulauan Riau (Kepri) menghadirkan layanan pelanggan atau customer ...
+
+[ID-ANTARA-020] (Indonesia | governance | id) Kemenpar targetkan devisa pariwisata 2027 capai 28,6 miliar dolar AS
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927168/kemenpar-targetkan-devisa-pariwisata-2027-capai-286-miliar-dolar-as | Date: Fri, 18 Dec 2026 14:24:23 +0700
+Kemenpar targetkan devisa pariwisata 2027 capai 28,6 miliar dolar AS. Kementerian Pariwisata (Kemenpar) menargetkan perolehan devisa sektor pariwisata mencapai 25,5 miliar hingga 28,6 ...
+
+[ID-ANTARA-021] (Indonesia | governance | id) Dishub Lampung: Lima pelabuhan disiapkan antisipasi libur akhir tahun
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927165/dishub-lampung-lima-pelabuhan-disiapkan-antisipasi-libur-akhir-tahun | Date: Fri, 18 Dec 2026 14:23:41 +0700
+Dishub Lampung: Lima pelabuhan disiapkan antisipasi libur akhir tahun. Kepala Dinas Perhubungan (Dishub) Provinsi Lampung Bambang Sumbogo mengatakan lima pelabuhan di wilayahnya telah ...
+
+[ID-ANTARA-022] (Indonesia | governance | id) Wapres minta kopi Papua disambungkan ke permintaan pasar global
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927162/wapres-minta-kopi-papua-disambungkan-ke-permintaan-pasar-global | Date: Fri, 18 Dec 2026 14:23:29 +0700
+Wapres minta kopi Papua disambungkan ke permintaan pasar global. Wakil Presiden Andi Amran Sulaiman meminta hasil perkebunan masyarakat Papua, termasuk kopi, dihubungkan dengan ...
+
+[ID-ANTARA-023] (Indonesia | governance | id) Bulog usul 50 persen dana OIP 2027 disalurkan di awal tahun
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927159/bulog-usul-50-persen-dana-oip-2027-disalurkan-di-awal-tahun | Date: Fri, 18 Dec 2026 14:22:23 +0700
+Bulog usul 50 persen dana OIP 2027 disalurkan di awal tahun. Perum Bulog mengusulkan agar sekitar 50 persen dana investasi pemerintah bagi perusahaan pada 2027 disalurkan di awal ...
+
+[ID-ANTARA-024] (Indonesia | governance | id) Pendapatan Pos Indonesia Jayapura capai Rp26,64 miliar hingga November
+Source: LKBN Antara News | URL: https://www.antaranews.com/video/5927147/pendapatan-pos-indonesia-jayapura-capai-rp2664-miliar-hingga-november | Date: Fri, 18 Dec 2026 14:18:41 +0700
+Pendapatan Pos Indonesia Jayapura capai Rp26,64 miliar hingga November. ANTARA - PT Pos Indonesia Kantor Cabang Utama Jayapura mencatat pendapatan Rp26,64 miliar dari layanan pengiriman surat ...
+
+[ID-ANTARA-025] (Indonesia | governance | id) Sinner kembali raih penghargaan favorit penggemar
+Source: LKBN Antara News | URL: https://www.antaranews.com/berita/5927156/sinner-kembali-raih-penghargaan-favorit-penggemar | Date: Fri, 18 Dec 2026 14:17:18 +0700
+Sinner kembali raih penghargaan favorit penggemar. Petenis Italia Jannik Sinner kembali meraih penghargaan favorit penggemar Fans’ Favourite kategori tunggal ...
+
+[GLB-UN-CLIMATE-001] (Global | climate | en) El Niño threatens more than 2 million children in Burundi
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/12/1168996 | Date: Mon, 14 Dec 2026 12:00:00 +0000
+El Niño threatens more than 2 million children in Burundi. In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.
+
+[GLB-UN-CLIMATE-002] (Global | climate | en) South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/12/1168980 | Date: Thu, 10 Dec 2026 12:00:00 +0000
+South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties. A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.
+
+[GLB-UN-CLIMATE-003] (Global | climate | en) ‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/12/1168952 | Date: Tue, 08 Dec 2026 12:00:00 +0000
+‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act. Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.
+
+[GLB-UN-CLIMATE-004] (Global | climate | en) Strongest El Niño on record pushes temperatures into uncharted territory, UN warns
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/12/1168922 | Date: Thu, 03 Dec 2026 12:00:00 +0000
+Strongest El Niño on record pushes temperatures into uncharted territory, UN warns. The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.
+
+[GLB-UN-CLIMATE-005] (Global | climate | en) Communities in Mexico tackle climate change ‘for our children and grandchildren’
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/12/1168912 | Date: Wed, 02 Dec 2026 12:00:00 +0000
+Communities in Mexico tackle climate change ‘for our children and grandchildren’. In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.
+
+[GLB-UN-CLIMATE-006] (Global | climate | en) Every drop counts: Why the world is gathering in Abu Dhabi to talk about water
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168890 | Date: Sun, 29 Nov 2026 12:00:00 +0000
+Every drop counts: Why the world is gathering in Abu Dhabi to talk about water. Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.
+
+[GLB-UN-CLIMATE-007] (Global | climate | en) From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168892 | Date: Sun, 29 Nov 2026 12:00:00 +0000
+From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis. In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.
+
+[GLB-UN-CLIMATE-008] (Global | climate | en) Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168881 | Date: Sat, 28 Nov 2026 12:00:00 +0000
+Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll. Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.
+
+[GLB-UN-CLIMATE-009] (Global | climate | en) Guterres laments COP31 outcome, urges climate justice from Barbados
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168856 | Date: Sun, 22 Nov 2026 12:00:00 +0000
+Guterres laments COP31 outcome, urges climate justice from Barbados. Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.
+
+[GLB-UN-CLIMATE-010] (Global | climate | en) COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168855 | Date: Sun, 22 Nov 2026 12:00:00 +0000
+COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’. COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.
+
+[GLB-UN-CLIMATE-011] (Global | climate | en) Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168834 | Date: Sat, 21 Nov 2026 12:00:00 +0000
+Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño. Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to meet their food needs.
+
+[GLB-UN-CLIMATE-012] (Global | climate | en) COP31: Countries demand stronger climate deal amid deadlock in Antalya
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168845 | Date: Fri, 20 Nov 2026 12:00:00 +0000
+COP31: Countries demand stronger climate deal amid deadlock in Antalya. A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activists warn the talks are headed for failure, and negotiators search for a deal that nearly 200 governments can accept.
+
+[GLB-UN-CLIMATE-013] (Global | climate | en) COP31: Ambition goes missing as fossil fuel language drops from draft deal
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168839 | Date: Thu, 19 Nov 2026 12:00:00 +0000
+COP31: Ambition goes missing as fossil fuel language drops from draft deal. A cat named Ambition went missing again at COP31 on Thursday. While activists delivered the message with humour, it reflected a serious concern: explicit references to moving away from fossil fuels had disappeared from the latest draft climate agreement. On the eve of the summit's scheduled close, ministers and the Presidency were still trying to bridge sharp differences as civil society groups pressed for stronger action.
+
+[GLB-UN-CLIMATE-014] (Global | climate | en) COP31 deadlock persists as countries launch new ‘climate reality check’
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168833 | Date: Wed, 18 Nov 2026 12:00:00 +0000
+COP31 deadlock persists as countries launch new ‘climate reality check’. With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world moves away from fossil fuels and whether a greener future can be called “just” if poorer countries cannot afford it.
+
+[GLB-UN-CLIMATE-015] (Global | climate | en) COP31: The push to protect warming oceans reaches the negotiating table
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168824 | Date: Tue, 17 Nov 2026 12:00:00 +0000
+COP31: The push to protect warming oceans reaches the negotiating table. From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps persisting and ministers struggling to bridge divisions over fossil fuels and climate finance as negotiations enter their final days.
+
+[GLB-UN-CLIMATE-016] (Global | climate | en) AI gets climate science right – until users push back
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168817 | Date: Mon, 16 Nov 2026 12:00:00 +0000
+AI gets climate science right – until users push back. The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.
+
+[GLB-UN-CLIMATE-017] (Global | climate | en) COP31 enters decisive week as climate talks face political test and AI initiatives gather pace
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168812 | Date: Mon, 16 Nov 2026 12:00:00 +0000
+COP31 enters decisive week as climate talks face political test and AI initiatives gather pace. New international initiatives on artificial intelligence and green industrialization showcased technology’s growing role in climate action, even as negotiators remained deadlocked on finance, fossil fuels and adaptation ahead of the final stretch of the UN talks.
+
+[GLB-UN-CLIMATE-018] (Global | climate | en) When the rains fail: Preparing for drought in Central America
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168776 | Date: Sat, 14 Nov 2026 12:00:00 +0000
+When the rains fail: Preparing for drought in Central America. Across Central America’s so-called Dry Corridor, farming families live at the mercy of the rains. In southwestern Honduras, Anastacio Martínez Gómez has spent most of his 73 years learning to work the land. But experience can only take him so far.
+
+[GLB-UN-CLIMATE-019] (Global | climate | en) COP31: Climate finance falls short as calls grow for polluters to pay
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168802 | Date: Fri, 13 Nov 2026 12:00:00 +0000
+COP31: Climate finance falls short as calls grow for polluters to pay. From emotional appeals for climate justice to high-stakes negotiations over billions of dollars, finance dominated discussions at COP31 on Friday. UN Secretary-General António Guterres warned that even tripling adaptation funding for vulnerable countries would meet less than a third of their needs, as pressure mounted on wealthy nations and major polluters to pay their fair share.
+
+[GLB-UN-CLIMATE-020] (Global | climate | en) COP31: New initiative targets AI and reliable climate change information
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168798 | Date: Fri, 13 Nov 2026 12:00:00 +0000
+COP31: New initiative targets AI and reliable climate change information. New guidance has been issued to ensure that people everywhere can obtain credible climate change information from artificial intelligence (AI) and understand how the technology impacts the environment.
+
+[GLB-UN-CLIMATE-021] (Global | climate | en) New platform aims to get money moving before disaster strikes
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168794 | Date: Thu, 12 Nov 2026 12:00:00 +0000
+New platform aims to get money moving before disaster strikes. UN agencies on Thursday launched a joint platform at COP31 in Antalya, Türkiye, that aims to secure access to more than $3 billion in risk financing to protect 75 million people and their livelihoods from climate shocks and natural hazards by 2030.
+
+[GLB-UN-CLIMATE-022] (Global | climate | en) COP31: Cities rise up the climate agenda as leaders face demands for action
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168792 | Date: Thu, 12 Nov 2026 12:00:00 +0000
+COP31: Cities rise up the climate agenda as leaders face demands for action. From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and vulnerable communities, while activists challenged governments to do more.
+
+[GLB-UN-CLIMATE-023] (Global | climate | en) ‘Make or bake time’: Guterres urges climate justice pact as leaders gather at COP31
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168783 | Date: Wed, 11 Nov 2026 12:00:00 +0000
+‘Make or bake time’: Guterres urges climate justice pact as leaders gather at COP31. UN chief António Guterres called for a new global climate justice agreement at COP31 on Wednesday, urging governments to tax fossil fuel companies to help countries bearing the brunt of a crisis they did little to cause. His appeal came as world leaders gathered in Antalya amid unresolved questions over climate finance and the future of fossil fuels.
+
+[GLB-UN-CLIMATE-024] (Global | climate | en) From Japan to Rwanda, early warnings are saving lives – but millions remain unprotected
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168787 | Date: Wed, 11 Nov 2026 12:00:00 +0000
+From Japan to Rwanda, early warnings are saving lives – but millions remain unprotected. Early warning systems are saving lives across the globe, but for millions of people the warning never arrives, UN Secretary-General António Guterres said on Wednesday, urging the world to protect every person on Earth by the end of 2027.
+
+[GLB-UN-CLIMATE-025] (Global | climate | en) COP31: Energy transition takes centre stage as countries map path beyond fossil fuels
+Source: UN News | URL: https://news.un.org/feed/view/en/story/2026/11/1168775 | Date: Tue, 10 Nov 2026 12:00:00 +0000
+COP31: Energy transition takes centre stage as countries map path beyond fossil fuels. The global energy transition took centre stage on the second day of COP31, as countries explored how to move away from fossil fuels, accelerate clean energy and overcome financial and infrastructure barriers standing in the way.
+
+[GLB-UN-SDG-001] (Global | governance | en) ‘A minister of water without water’: UN conference closes with call for action, not just talk
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168977 | Date: Thu, 10 Dec 2026 12:00:00 +0000
+‘A minister of water without water’: UN conference closes with call for action, not just talk. For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.
+
+[GLB-UN-SDG-002] (Global | governance | en) ‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168964 | Date: Wed, 09 Dec 2026 12:00:00 +0000
+‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up. When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.
+
+[GLB-UN-SDG-003] (Global | governance | en) World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168955 | Date: Tue, 08 Dec 2026 12:00:00 +0000
+World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan. The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.
+
+[GLB-UN-SDG-004] (Global | governance | en) ‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168952 | Date: Tue, 08 Dec 2026 12:00:00 +0000
+‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act. Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.
+
+[GLB-UN-SDG-005] (Global | governance | en) World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168938 | Date: Sat, 05 Dec 2026 12:00:00 +0000
+World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert. Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.
+
+[GLB-UN-SDG-006] (Global | governance | en) ‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168936 | Date: Fri, 04 Dec 2026 12:00:00 +0000
+‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food. Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.
+
+[GLB-UN-SDG-007] (Global | governance | en) UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168929 | Date: Thu, 03 Dec 2026 12:00:00 +0000
+UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’. Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.
+
+[GLB-UN-SDG-008] (Global | governance | en) Communities in Mexico tackle climate change ‘for our children and grandchildren’
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168912 | Date: Wed, 02 Dec 2026 12:00:00 +0000
+Communities in Mexico tackle climate change ‘for our children and grandchildren’. In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.
+
+[GLB-UN-SDG-009] (Global | governance | en) World’s deepest lake sends telltale climate signals as UN Water Conference nears
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/12/1168913 | Date: Tue, 01 Dec 2026 12:00:00 +0000
+World’s deepest lake sends telltale climate signals as UN Water Conference nears. Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.
+
+[GLB-UN-SDG-010] (Global | governance | en) Access is key to ending AIDS, UN warns, in call to action
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168904 | Date: Mon, 30 Nov 2026 12:00:00 +0000
+Access is key to ending AIDS, UN warns, in call to action. 45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.
+
+[GLB-UN-SDG-011] (Global | governance | en) Every drop counts: Why the world is gathering in Abu Dhabi to talk about water
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168890 | Date: Sun, 29 Nov 2026 12:00:00 +0000
+Every drop counts: Why the world is gathering in Abu Dhabi to talk about water. Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.
+
+[GLB-UN-SDG-012] (Global | governance | en) From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168892 | Date: Sun, 29 Nov 2026 12:00:00 +0000
+From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis. In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.
+
+[GLB-UN-SDG-013] (Global | governance | en) Governments and experts gather in Nairobi to tackle the global housing crisis
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168873 | Date: Wed, 25 Nov 2026 12:00:00 +0000
+Governments and experts gather in Nairobi to tackle the global housing crisis. A home is a place where people can feel safe. Yet billions worldwide do not have a proper place to live. As the global housing crisis deepens, government representatives and housing experts are gathering at the United Nations in Nairobi from 26-27 November to discuss how to address it.
+
+[GLB-UN-SDG-014] (Global | governance | en) Somalia: Famine risk decreases in Baidoa – but millions still going hungry
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168874 | Date: Wed, 25 Nov 2026 12:00:00 +0000
+Somalia: Famine risk decreases in Baidoa – but millions still going hungry. Millions of people in Somalia still face severe food shortages and malnutrition despite the reduced risk of famine in Baidoa, global food security experts warned on Wednesday.
+
+[GLB-UN-SDG-015] (Global | governance | en) COP31: The push to protect warming oceans reaches the negotiating table
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168824 | Date: Tue, 17 Nov 2026 12:00:00 +0000
+COP31: The push to protect warming oceans reaches the negotiating table. From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps persisting and ministers struggling to bridge divisions over fossil fuels and climate finance as negotiations enter their final days.
+
+[GLB-UN-SDG-016] (Global | governance | en) COP31: Cities rise up the climate agenda as leaders face demands for action
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/11/1168792 | Date: Thu, 12 Nov 2026 12:00:00 +0000
+COP31: Cities rise up the climate agenda as leaders face demands for action. From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and vulnerable communities, while activists challenged governments to do more.

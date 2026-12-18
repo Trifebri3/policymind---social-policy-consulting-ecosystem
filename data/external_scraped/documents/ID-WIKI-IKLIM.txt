@@ -1,0 +1,7 @@
+TITLE: Perubahan iklim di Indonesia
+SOURCE: Wikipedia Indonesia (Public Knowledge) (https://id.wikipedia.org/wiki/Perubahan_iklim_di_Indonesia)
+SCOPE: Indonesia | DOMAIN: climate | LANGUAGE: id
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:22.249584+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Perubahan iklim mengacu pada perubahan suhu dan pola cuaca dalam jangka panjang. Pergeseran ini mungkin bersifat alami, tetapi sejak periode 1800-an, aktivitas manusia telah menjadi pendorong utama perubahan iklim, terutama dengan pembakaran bahan bakar fosil yang menghasilkan gas yang memerangkap panas.

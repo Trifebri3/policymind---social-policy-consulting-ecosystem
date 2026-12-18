@@ -1,0 +1,7 @@
+TITLE: Kemiskinan di Indonesia
+SOURCE: Wikipedia Indonesia (Public Knowledge) (https://id.wikipedia.org/wiki/Kemiskinan_di_Indonesia)
+SCOPE: Indonesia | DOMAIN: economy | LANGUAGE: id
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:19.226700+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Kemiskinan di Indonesia merupakan masalah yang besar meskipun dalam beberapa tahun terakhir angka resmi menunjukkan tren yang menurun sedikit demi sedikit. Karena daerah pedesaan yang padat di Jawa, Bali, Lombok, dan sebagian Sumatra, kemiskinan dapat diklasifikasikan ke dalam kemiskinan pedesaan dan perkotaan. Kemiskinan perkotaan lazim tidak hanya di Jabodetabek, tetapi juga di Medan dan Surabaya.

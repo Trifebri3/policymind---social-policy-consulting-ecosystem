@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/*.log
+
+# OS / IDE / Office Lock Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
+
+# Frontend & Local DB
+node_modules/
+frontend/dist/
+*.db
+*.sqlite3
+
+# Reports, Academic Manuscripts & Local Media
+docs/
+*.docx
+*.pdf
+!data/sample_documents/*.pdf
+!data/sample_documents/*.docx
+
+# AI Coding Assistant Local Traces
+.claude/
+.gemini/
+.agents/
+.cursor/
+.antigravity/
+CLAUDE.md
+AGENTS.md
+GEMINI.md

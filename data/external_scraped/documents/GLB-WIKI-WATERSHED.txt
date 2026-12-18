@@ -1,0 +1,7 @@
+TITLE: Watershed management
+SOURCE: Wikipedia English (Public Knowledge) (https://en.wikipedia.org/wiki/Watershed_management)
+SCOPE: Global | DOMAIN: environment | LANGUAGE: en
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:22.116216+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Watershed management is the study of the relevant characteristics of a watershed aimed at the sustainable distribution of its resources and the process of creating and implementing plans, programs and projects to sustain and enhance watershed functions that affect the plant, animal, and human communities within the watershed boundary. Features of a watershed that agencies seek to manage to include water supply, water quality, drainage, stormwater runoff, water rights and the overall planning and utilization of watersheds. Landowners, land use agencies, stormwater management experts, environmental specialists, water use surveyors and communities all play an integral part in watershed management.

@@ -1,0 +1,7 @@
+TITLE: Ketahanan pangan
+SOURCE: Wikipedia Indonesia (Public Knowledge) (https://id.wikipedia.org/wiki/Ketahanan_pangan)
+SCOPE: Indonesia | DOMAIN: food_security | LANGUAGE: id
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:20.418710+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Ketahanan pangan atau (keter)jaminan pangan adalah ketersediaan pangan dan kemampuan seseorang untuk mengaksesnya. Sebuah rumah tangga dikatakan memiliki ketahanan pangan jika penghuninya tidak berada dalam kondisi kelaparan atau dihantui ancaman kelaparan. Ketahanan pangan merupakan ukuran kelentingan terhadap gangguan pada masa depan atau ketiadaan suplai pangan penting akibat berbagai faktor seperti kekeringan, gangguan perkapalan, kelangkaan bahan bakar, ketidak stabilan ekonomi, peperangan, dan sebagainya. Penilaian ketahanan pangan dibagi menjadi keswadayaan atau keswasembadaan perorangan (self-sufficiency) dan ketergantungan eksternal yang membagi serangkaian faktor risiko. Meski berbagai negara sangat menginginkan keswadayaan secara perorangan untuk menghindari risiko kegagalan transportasi, tetapi hal ini sulit dicapai di negara maju karena profesi masyarakat yang sudah sangat beragam dan tingginya biaya produksi bahan pangan jika tidak diindustrialisasikan. Kebalikannya, keswadayaan perorangan yang tinggi tanpa perekonomian yang memadai akan membuat suatu negara memiliki kerawanan produksi.

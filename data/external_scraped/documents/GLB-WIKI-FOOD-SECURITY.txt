@@ -1,0 +1,7 @@
+TITLE: Food security
+SOURCE: Wikipedia English (Public Knowledge) (https://en.wikipedia.org/wiki/Food_security)
+SCOPE: Global | DOMAIN: food_security | LANGUAGE: en
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:22.091013+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Food security is the state of having reliable access to a sufficient quantity of affordable, healthy food. The availability of food for people of any class, gender, status, ethnicity, or religion is another element of food protection. Similarly, household food security is considered to exist when all the members of a family have consistent access to enough food for an active, healthy life. Food-secure individuals do not live in hunger or fear of starvation. Food security includes resilience to future disruptions of food supply. Such a disruption could occur due to various risk factors such as droughts and floods, shipping disruptions, fuel shortages, economic instability, and wars. Food insecurity is the opposite of food security: a state where there is only limited or uncertain availability of suitable food.

@@ -1,0 +1,7 @@
+TITLE: Deforestasi di Indonesia
+SOURCE: Wikipedia Indonesia (Public Knowledge) (https://id.wikipedia.org/wiki/Deforestasi_di_Indonesia)
+SCOPE: Indonesia | DOMAIN: environment | LANGUAGE: id
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:20.141325+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+Deforestasi di Indonesia mencakup hilangnya hutan dan tutupan vegetasi dalam jangka panjang di sebagian besar wilayah negara tersebut; fenomena ini telah menimbulkan dampak lingkungan dan sosial yang masif. Indonesia merupakan rumah bagi beberapa hutan yang paling beragam secara hayati di dunia dan menempati peringkat ketiga dalam hal jumlah spesies di belakang Brasil dan Republik Demokratik Kongo.

@@ -1,0 +1,38 @@
+POLICYMIND EXTERNAL KNOWLEDGE CORPUS BATCH 068
+RECORD_RANGE: 3351-3359 | GOVERNANCE: external_scraped / unvalidated
+========================================================================
+[GLB-UN-SDG-017] (Global | governance | en) Samarkand: A ‘living museum’ on the Silk Road grapples with a tourism boom
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168711 | Date: Sat, 31 Oct 2026 12:00:00 +0000
+Samarkand: A ‘living museum’ on the Silk Road grapples with a tourism boom. As the sun sets over Samarkand’s majestic Registan, its last rays glint across the turquoise mosaics. Dusk settles on the ancient square where great trade routes have crossed for centuries.
+
+[GLB-UN-SDG-018] (Global | governance | en) Soil mapping aims to boost agricultural production in Kenya
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168657 | Date: Fri, 23 Oct 2026 12:00:00 +0000
+Soil mapping aims to boost agricultural production in Kenya. A new Kenyan initiative is helping farmers better understand their soils in a bid to improve crop yields amid intensifying climate shocks.
+
+[GLB-UN-SDG-019] (Global | governance | en) Protecting Earth’s fragile biodiversity takes spotlight at Armenia talks
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168620 | Date: Mon, 19 Oct 2026 12:00:00 +0000
+Protecting Earth’s fragile biodiversity takes spotlight at Armenia talks. Biodiversity losses continue to upend the lives of billions of people whose future prosperity depends on countries taking urgent action to protect our planet, the top UN official leading talks at the UN Biodiversity Conference in Yerevan, said on Monday.
+
+[GLB-UN-SDG-020] (Global | governance | en) COP17: The world has a plan to save nature. Is it working?
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168618 | Date: Sat, 17 Oct 2026 12:00:00 +0000
+COP17: The world has a plan to save nature. Is it working?. The UN Secretary-General has called for an end to the “war on nature”. On Monday, governments gathering in Yerevan, Armenia, will have to confront a more practical question: are they doing enough to win the peace and put the world’s biodiversity goals back on track?
+
+[GLB-UN-SDG-021] (Global | governance | en) Guterres urges faster action and financing to stop biodiversity loss
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168610 | Date: Fri, 16 Oct 2026 12:00:00 +0000
+Guterres urges faster action and financing to stop biodiversity loss. The United Nations Secretary-General appealed on Friday for governments, businesses and communities to accelerate efforts to protect biodiversity for future generations and all life on Earth.
+
+[GLB-UN-SDG-022] (Global | governance | en) The world is waging a ‘war on nature’ as progress on biodiversity targets lags
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168607 | Date: Thu, 15 Oct 2026 12:00:00 +0000
+The world is waging a ‘war on nature’ as progress on biodiversity targets lags. Fewer than half of the national targets set to protect the world’s plants, animals and ecosystems are on track, the UN warns in a new report, days before countries gather in Yerevan, Armenia, for the COP17 biodiversity conference.
+
+[GLB-UN-SDG-023] (Global | governance | en) World News in Brief: Gaza braces for winter amid attacks, joint patrols in CAR, 90 cities commit to sustainable development
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168596 | Date: Wed, 14 Oct 2026 12:00:00 +0000
+World News in Brief: Gaza braces for winter amid attacks, joint patrols in CAR, 90 cities commit to sustainable development. The UN and its partners are stepping up preparations in Gaza for the approaching cold and rainy season, even as attacks affecting civilians continue, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Wednesday.
+
+[GLB-UN-SDG-024] (Global | governance | en) Global action to end violence against children is lagging behind risks: UN expert
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168582 | Date: Tue, 13 Oct 2026 12:00:00 +0000
+Global action to end violence against children is lagging behind risks: UN expert. The UN Special Representative on Violence Against Children has called for stronger global action to protect boys and girls caught up in a growing number of crises, as current efforts fall short.
+
+[GLB-UN-SDG-025] (Global | governance | en) Rise in poverty is ‘a wake-up call for the world’, UN development chief says
+Source: UN News SDGs | URL: https://news.un.org/feed/view/en/story/2026/10/1168574 | Date: Mon, 12 Oct 2026 12:00:00 +0000
+Rise in poverty is ‘a wake-up call for the world’, UN development chief says. The number of people living in “multidimensional” poverty has risen for the first time in 15 years, reaching 1.2 billion, as families struggle to meet their basic needs.

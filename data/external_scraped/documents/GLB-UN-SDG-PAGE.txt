@@ -1,0 +1,26 @@
+TITLE: United Nations Sustainable Development Goals — Global Agenda
+SOURCE: United Nations (UN.org) (https://www.un.org/sustainabledevelopment/sustainable-development-goals/)
+SCOPE: Global | DOMAIN: governance | LANGUAGE: en
+PUBLICATION_DATE: 2026-12-18 | SCRAPED_AT: 2026-12-18T07:50:20.598302+00:00
+GOVERNANCE: source_type=external_scraped | validation_status=unvalidated
+---
+The Sustainable Development Goals are the blueprint to achieve a better and more sustainable future for all. They address the global challenges we face, including those related to poverty, inequality, climate change , environmental degradation, peace and justice. The 17 Goals are all interconnect ed, and in order to leave no one behind, it is important that we achieve them all by 2030. Click on any specific Goal below to learn more about each issue and take action.
+Economic growth must be inclusive to provide sustainable jobs and promote equality.
+The food and agriculture sector offers key solutions for development, and is central for hunger and poverty eradication.
+Ensuring healthy lives and promoting the well-being for all at all ages is essential to sustainable development.
+Obtaining a quality education is the foundation to improving people’s lives and sustainable development.
+Gender equality is not only a fundamental human right, but a necessary foundation for a peaceful, prosperous and sustainable world.
+Clean, accessible water for all is an essential part of the world we want to live in.
+Energy is central to nearly every major challenge and opportunity.
+Sustainable economic growth will require societies to create the conditions that allow people to have quality jobs.
+Goal 9: Industry, Innovation, and Infrastructure
+Investments in infrastructure are crucial to achieving sustainable development.
+To reduce inequalities, policies should be universal in principle, paying attention to the needs of disadvantaged and marginalized populations.
+There needs to be a future in which cities provide opportunities for all, with access to basic services, energy, housing, transportation and more.
+Goal 12: Responsible Consumption and Production
+Climate change is a global challenge that affects everyone, everywhere.
+Careful management of this essential global resource is a key feature of a sustainable future.
+Sustainably manage forests, combat desertification, halt and reverse land degradation, halt biodiversity loss
+Goal 16: Peace, Justice and Strong Institutions
+Access to justice for all, and building effective, accountable institutions at all levels.
+Revitalize the global partnership for sustainable development.

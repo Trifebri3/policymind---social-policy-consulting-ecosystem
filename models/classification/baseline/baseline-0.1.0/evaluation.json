@@ -1,0 +1,123 @@
+{
+  "model_version": "baseline-0.1.0",
+  "model_type": "tfidf_ovr_logreg",
+  "dataset_version": "synthetic-v0.1",
+  "dataset_source_type": "synthetic",
+  "evaluation_scope": "synthetic_pipeline_evaluation",
+  "split_info": {
+    "train": 120,
+    "validation": 25,
+    "test": 25
+  },
+  "random_seed": 42,
+  "library_versions": {
+    "python": "3.13.15",
+    "scikit_learn": "1.10.0",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "training_config": {
+    "random_seed": 42,
+    "class_weight": "balanced",
+    "c_value": 1.0,
+    "vectorizer": {
+      "max_features": 5000,
+      "ngram_min": 1,
+      "ngram_max": 2,
+      "min_df": 1,
+      "sublinear_tf": true
+    },
+    "vocabulary_size": 979
+  },
+  "macro_f1": 0.875,
+  "micro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "hamming_loss": 0.0,
+  "subset_accuracy": 1.0,
+  "inference_latency_ms_avg": 0.1746,
+  "global_threshold_comparison": {
+    "global_threshold": 0.5,
+    "global_macro_f1": 0.8571,
+    "global_micro_f1": 0.9841,
+    "optimized_macro_f1": 0.875,
+    "optimized_micro_f1": 1.0
+  },
+  "per_label_metrics": [
+    {
+      "label": "environment",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    },
+    {
+      "label": "economy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    },
+    {
+      "label": "health",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    },
+    {
+      "label": "education",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    },
+    {
+      "label": "food_security",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4,
+      "optimized_threshold": 0.45,
+      "threshold_note": null
+    },
+    {
+      "label": "governance",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    },
+    {
+      "label": "climate",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3,
+      "optimized_threshold": 0.55,
+      "threshold_note": null
+    },
+    {
+      "label": "social",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "optimized_threshold": 0.5,
+      "threshold_note": null
+    }
+  ],
+  "limitations": [
+    "One-vs-Rest logistic scores are uncalibrated and should not be interpreted as probabilities of truth.",
+    "Evaluated on synthetic unvalidated data; metrics verify pipeline behavior and must NOT be claimed as real-world performance."
+  ]
+}
